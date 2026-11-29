@@ -53,10 +53,13 @@
   .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
   a{text-decoration:none}
   /* Header */
-  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header{position:sticky;top:0;z-index:50;background:linear-gradient(120deg,#081a36 0%,var(--navy) 48%,#173d6e 100%);border-bottom:3px solid var(--gold);box-shadow:0 6px 20px rgba(6,17,38,.30)}
   .hbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
-  .brand{font-weight:900;color:var(--navy);font-size:17px;letter-spacing:.2px;line-height:1.2}
-  .brand small{display:block;font-weight:600;color:var(--gold2);font-size:11px;letter-spacing:1.2px;text-transform:uppercase}
+  .brand-wrap{display:flex;align-items:center;gap:11px}
+  .logo-mark{width:41px;height:41px;border-radius:11px;background:linear-gradient(135deg,#ecca85,#c9a24b);color:#0a1e3f;font-weight:900;font-size:16px;letter-spacing:.5px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(169,133,47,.45);flex:none}
+  .brand{font-weight:900;color:#fff;font-size:17px;letter-spacing:.2px;line-height:1.2}
+  .brand small{display:block;font-weight:600;color:var(--gold);font-size:11px;letter-spacing:1.2px;text-transform:uppercase}
+  .hd-actions{display:flex;gap:8px;align-items:center}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:999px;padding:15px 26px;font-size:15.5px;transition:.15s;border:2px solid transparent;cursor:pointer;text-align:center}
   .btn-call{background:linear-gradient(135deg,#ecca85,#c9a24b);color:#0a1e3f;box-shadow:0 6px 18px rgba(169,133,47,.35)}
   .btn-call:hover{background:linear-gradient(135deg,#e2c273,#b98f36)}
@@ -189,8 +192,8 @@
 
 <header>
   <div class="wrap hbar">
-    <div class="brand">PHÚ CƯỜNG<small>Showroom TOTO chính thức — Hưng Yên</small></div>
-    <a class="btn btn-call btn-sm" href="tel:0912056534">📞 0912 056 534</a>
+    <div class="brand-wrap"><div class="logo-mark">PC</div><div class="brand">PHÚ CƯỜNG<small>Showroom TOTO chính thức — Hưng Yên</small></div></div>
+    <div class="hd-actions"><a class="btn btn-zalo btn-sm" href="https://zalo.me/0912056534" target="_blank" rel="noopener">💬 Zalo</a><a class="btn btn-call btn-sm" href="tel:0912056534">📞 0912 056 534</a></div>
   </div>
 </header>
 
